@@ -1,4 +1,4 @@
-# COLLÉGORA — 1.0.4 — bibliothèque d’exercices et ateliers
+# COLLÉGORA — 1.0.5 — dossiers d’évaluation complets
 
 Plateforme pédagogique indépendante, gratuite et installable, pour réviser de la sixième à la troisième. Version de référence fonctionnelle du projet, en français. Aucune identité personnelle dans le code. Aucun compte, publicité, dépendance JavaScript ou police externe.
 
@@ -6,12 +6,12 @@ Plateforme pédagogique indépendante, gratuite et installable, pour réviser de
 
 1. Dans la version précédente, aller dans **Paramètres > Exporter JSON** pour garder une sauvegarde privée.
 2. Décompresser le ZIP. Dans le dépôt `collegora/collegora.github.io`, cliquer sur **Add file > Upload files**.
-3. Déposer les **15 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
-4. Message du commit : `COLLÉGORA 1.0.4 - Exercices et activités`. Commit directement sur main.
+3. Déposer les **16 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
+4. Message du commit : `COLLÉGORA 1.0.5 - Dossiers complets`. Commit directement sur main.
 5. Attendre la fin du déploiement GitHub Pages. Ouvrir https://collegora.github.io/ et actualiser deux fois si nécessaire. Si l'ancienne interface reste affichée, fermer la PWA et tous ses onglets, puis rouvrir le site. Ne pas effacer les données du navigateur.
 6. Installer sur PC/Android via le navigateur compatible ; sur iPhone/iPad, depuis Safari, partager puis ajouter à l'écran d'accueil. Une fois le service worker installé et la mise en cache terminée, les ressources locales sont utilisables hors connexion.
 
-La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 1.0.3 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON.
+La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 1.0.4 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON. Les ateliers précédemment terminés restent enregistrés mais sont indiqués en cours jusqu’à ce que l’utilisateur valide leur nouvelle partie B ; les trois premières réponses sont conservées.
 
 ## Interface et fonctionnalités
 
@@ -21,7 +21,7 @@ La clé localStorage `collegora-v1` et les identifiants des fiches et questions 
 - 325 dossiers avec trois vues séparées Cours / Exercices / Corrigés. Cours et méthodes lisibles, cas résolus, navigation par chapitre, espace de réponse écrite sauvegardé localement, auto-évaluation déclarative et impression du cours, des exercices seuls, des corrigés ou du dossier complet. 47 dossiers disposent en plus de nouvelles sections rédigées et de situations à résoudre couvrant les 18 familles de matières.
 - Quiz corrigés, séries de calculs générées localement, reprise des erreurs.
 - Cartes mémoire : rappel actif avec réponse masquée, puis auto-évaluation. Rappels après 1, 2, 4, 7 ou 14 jours selon les réponses ; les cartes dues sont prioritaires. Pas de notification système ni de tâche de fond.
-- Bibliothèque d’exercices écrits : 422 ressources, 938 questions écrites, filtres par classe, matière, format et avancement, recherche, pagination. Sujet et corrigé séparés, réponse par question sauvegardée localement, impression/PDF des sujets ou corrigés et du dossier complet, progression déclarée. Les réponses aux applications par chapitre sont partagées avec la fiche correspondante.
+- Bibliothèque d’exercices écrits : 422 ressources, 1 226 questions écrites, filtres par classe, matière, format et avancement, recherche, pagination. Sujet et corrigé séparés, réponse par question sauvegardée localement, impression/PDF des sujets ou corrigés et du dossier complet, progression déclarée. Les 72 ateliers sont désormais de véritables dossiers en deux parties, barème par question et auto-évaluation manuelle sur 20. Les réponses aux applications par chapitre sont partagées avec la fiche correspondante.
 - Tableau de bord par niveau et matière, historique réel des quiz, export CSV de cet historique, rappels mémoire et résultats auto-évalués de brevet.
 - Espace enseignant : 5, 10, 20, 30, 40 ou 50 questions, choix QCM/applications écrites/mixte, titre personnalisable, sélection multi-chapitres, nombre disponible affiché, corrigé imprimable séparé du sujet. Aucun doublon dans une fiche. Si le nombre disponible est inférieur à la demande, le générateur fournit les questions disponibles et l'indique.
 - Espace brevet : sujet et corrigé séparés, impression, barème indicatif, résultat déclaré par l'apprenant distinct des scores de quiz.
@@ -29,7 +29,7 @@ La clé localStorage `collegora-v1` et les identifiants des fiches et questions 
 
 ## Corpus
 
-325 fiches enrichies (81 en 6e, 82 en 5e, 75 en 4e, 87 en 3e), 650 QCM, 697 applications écrites intégrées aux fiches (325 applications guidées, 325 exercices approfondis et 47 situations supplémentaires) et 25 activités écrites distinctes. La nouvelle bibliothèque ajoute 72 ateliers originaux à 3 questions chacun : un par couple classe/matière, 216 nouvelles questions, documents pédagogiques, durée estimée et barème indicatif /10. Total consultable : 422 ressources (325 séries de chapitre, 25 anciennes activités et 72 ateliers), 938 questions ouvertes distinctes. Les ateliers à document sont imprimables séparément et ne sont pas mélangés au générateur enseignant de 50 questions afin de préserver leur contexte. Catégories de classement : mathématiques, français, histoire, géographie, EMC, anglais, sciences/SVT, physique-chimie, technologie/numérique, arts plastiques, éducation musicale, EPS, espagnol, allemand, histoire des arts, médias et information, vie affective et relationnelle, méthodes et autonomie.
+325 fiches enrichies (81 en 6e, 82 en 5e, 75 en 4e, 87 en 3e), 650 QCM, 697 applications écrites intégrées aux fiches (325 applications guidées, 325 exercices approfondis et 47 situations supplémentaires) et 25 activités écrites distinctes. Les 72 ateliers originaux, un par couple classe/matière, comportent désormais 7 questions chacun : deux parties sur 10 points, deux documents de travail, 504 questions et 504 barèmes détaillés (288 nouvelles questions par rapport à la 1.0.4). Durée indicative de 40 à 55 minutes et auto-évaluation manuelle sur 20. Total consultable : 422 ressources (325 séries de chapitre, 25 anciennes activités et 72 ateliers), 1 226 questions ouvertes distinctes. Les ateliers à document sont imprimables séparément et ne sont pas mélangés au générateur enseignant de 50 questions afin de préserver leur contexte. Catégories de classement : mathématiques, français, histoire, géographie, EMC, anglais, sciences/SVT, physique-chimie, technologie/numérique, arts plastiques, éducation musicale, EPS, espagnol, allemand, histoire des arts, médias et information, vie affective et relationnelle, méthodes et autonomie.
 
 Préparation au brevet général (session 2027) :
 - 2 sujets de mathématiques /20 ;
@@ -56,9 +56,9 @@ Progression, historique, favoris, préférences, notes, brouillons, cartes mémo
 ## Maintenance
 
 - index.html : structure, en-tête, navigation ; style.css : système graphique, mobile, impression.
-- content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet ; dossiers.js : 47 compléments supplémentaires ; ateliers.js : 72 ateliers originaux couvrant les 72 couples classe/matière.
+- content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet ; dossiers.js : 47 compléments supplémentaires ; ateliers.js : 72 ateliers originaux couvrant les 72 couples classe/matière ; evaluations.js : extensions en deux parties, compétences et barèmes détaillés sur 20.
 - brevet.js : sujets et corrigés originaux ; app.js : interface et fonctions.
 - manifest.webmanifest, sw.js, deux icônes PNG : installation et cache versionné.
-- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.4.
+- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.5.
 - Voir VERIFICATION.md pour les vérifications et les limites des tests.
 - Projet indépendant non affilié à l'Éducation nationale. Conserver la licence MIT du dépôt.

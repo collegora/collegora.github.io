@@ -131,7 +131,7 @@ atelier("5e","francais","Transformer et interpréter un récit",30,
 atelier("5e","histoire","Comparer les mondes médiévaux",25,
 "Repères : Justinien règne sur l'Empire byzantin de 527 à 565. Charlemagne est couronné empereur en 800. L'Hégire, départ de Mahomet de La Mecque vers Médine, date de 622 ; elle marque le début du calendrier musulman.",
 [
-["Place les trois repères sur une frise, dans l'ordre chronologique.","527–565, 622, 800. Orienter la frise vers les dates croissantes et indiquer les siècles (VIe, VIIe, IXe).",3],
+["Place les trois repères sur une frise, dans l'ordre chronologique.","527–565, 622, 800. Orienter la frise vers les dates croissantes et indiquer les siècles (VIe, VIIe, VIIIe).",3],
 ["Identifie les ensembles politiques ou religieux concernés et un centre majeur pour chacun.","Empire byzantin : Constantinople ; monde carolingien : notamment Aix-la-Chapelle sous Charlemagne ; débuts de l'islam : La Mecque et Médine.",3],
 ["Explique pourquoi la Méditerranée médiévale est aussi un espace de contacts.","Des sociétés et pouvoirs différents se côtoient, échangent biens, savoirs et techniques et connaissent également des conflits. Les ports et routes relient les territoires ; un contact n'implique pas l'absence de tensions.",4]]);
 atelier("5e","geo","Comprendre l'accès à une ressource",25,

@@ -1,4 +1,16 @@
-# COLLÉGORA 1.0.4 — vérification de la bibliothèque d’exercices
+# COLLÉGORA 1.0.5 — dossiers d’évaluation complets
+
+- 72 dossiers pédagogiques couvrent les 4 niveaux et les 18 catégories. Chacun dispose de deux documents de travail, de compétences annoncées, de 7 questions, de 7 corrigés et de 7 répartitions de points. Total 504 questions, dont 288 nouvelles, barème 10 + 10 = 20 par dossier.
+- 325 séries de chapitre et 25 activités courtes conservées. Bibliothèque : 422 ressources, 1 226 questions ouvertes distinctes.
+- Tests en DOM simulé : accès aux parties sans correction, sauvegarde des réponses, reprise du travail entre fiches et bibliothèque, lecture du corrigé, sélection et sauvegarde des points d'auto-évaluation (par demi-point), total partiel et final, validation des données importées, compatibilité avec les anciens brouillons. Les anciens ateliers marqués terminés sont à compléter pour la nouvelle partie B.
+- 1 266 vues HTML des ressources (422 sujets, 422 corrigés, 422 dossiers complets) validées par un parseur : aucun identifiant dupliqué, aucune correction dans les sujets ; les 72 sujets ont 7 espaces de réponse et les 72 corrigés 7 contrôles de points.
+- Vérification des totaux, unicité des identifiants, cohérence des fichiers du cache et conservation de 325 fiches, 650 QCM, 697 questions intégrées aux chapitres, 25 anciennes activités, 13 ressources brevet et génération de 50 questions enseignant.
+- Les documents pédagogiques, scénarios et valeurs simulées sont identifiés comme tels. Les exercices sont originaux, non des annales officielles. L'auto-évaluation n'est pas une correction automatique. Aucune validation indépendante par des enseignants.
+- Le navigateur graphique local reste indisponible : rendu réel, impression/PDF, installation et fonctionnement hors connexion sont à contrôler après publication.
+
+## Contrôles de la version précédente
+
+### COLLÉGORA 1.0.4 — vérification de la bibliothèque d’exercices
 
 - 72 ateliers originaux à 3 questions (216 nouvelles questions), chacun doté d'un document ou d'une situation de travail, d'une durée indicative et d'un barème sur 10. Tous les couples des 4 niveaux et des 18 catégories sont couverts.
 - 325 séries de chapitre (697 questions précédemment disponibles), 25 activités courtes conservées, 72 ateliers : 422 ressources, 938 questions écrites distinctes.
