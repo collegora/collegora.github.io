@@ -1,27 +1,20 @@
-# Vérification — version 0.3.0
+# COLLÉGORA 1.0.0 — compte rendu de vérification
 
-- JavaScript : syntaxe app.js, brevet.js et details.js ; exécution commune dans Node avec simulation DOM minimale.
-- 324 identifiants de fiches et 324 compléments uniques ; aucune fiche manquante ou orpheline.
-- 648 QCM conservés, 25 activités écrites conservées.
-- 324 rendus de fiches, 8 rendus de sujets et 8 rendus de corrigés réussis ; aucun corrigé injecté dans le rendu sujet.
-- Somme des points contrôlée pour chaque partie ; mathématiques A et B /20, français /100, histoire-géographie /40 + EMC /20, sciences /10 par discipline, oral /20.
-- Références officielles et données pédagogiques construites explicitement distinguées.
-- Les vérifications sont structurelles ; pas de validation par des enseignants ni de test visuel sur appareils physiques. Tester l’impression sur PC et l’ouverture hors connexion après déploiement.
-- Le stockage local conserve sa clé et son schéma. Les sujets ne sont pas notés automatiquement.
+## Tests réalisés
 
-## Contrôles précédents (0.2.0)
-# Vérification — version 0.2.0
+- Vérification syntaxique JavaScript : content.js, details.js, brevet.js, app.js, sw.js.
+- Exécution des scripts dans Node.js avec DOM simulé : 324 fiches, 324 compléments uniques, 648 questions avec trois propositions distinctes, 25 activités, 18 catégories.
+- Corpus content.js et details.js identiques à la version 0.3.0 : préservation des contenus et des identifiants.
+- 324 rendus de fiches de révision, 13 rendus sujets brevet et 13 rendus corrigés : absence d'injection des réponses dans la vue sujet ; contrôle du total des points de chaque partie.
+- Catalogue : recherche, filtres de progression, favoris, marquage de lecture.
+- Quiz : réponse correcte/incorrecte, historique, erreur à revoir et calculs générés.
+- Cartes mémoire : sélection de 10 cartes, affichage de la réponse, enregistrement et planification du rappel.
+- Enseignants : sélection de chapitres, production de 50 QCM distincts, 50 applications écrites, 50 questions mixtes ; limitation réaliste lorsque le corpus sélectionné est insuffisant.
+- Enregistrement des résultats déclarés : français et deux notes distinctes histoire-géographie/EMC.
+- Notes et brouillons locaux, échappement HTML des notes, changement du thème et taille du texte, export/import logique JSON, filtrage des identifiants invalides, compatibilité d'une ancienne sauvegarde.
+- Analyse HTML des 13 écrans échantillons : pas d'identifiants dupliqués.
+- Cohérence des URL du cache, des fichiers du manifeste et de l'archive.
 
-## Résultats réalisés
-- Syntaxe JavaScript des trois scripts, manifeste JSON et existence des fichiers.
-- 324 fiches, 648 questions à trois choix distincts avec un choix correct et une explication, 25 activités ouvertes avec consigne et corrigé ou critères.
-- Identifiants de fiches et questions uniques.
-- Comparaison intégrale des 88 fiches précédentes : inchangées.
-- 18 catégories de classement, toutes représentées pour les quatre classes.
-- Vérification logique des filtres, pagination du catalogue, compteur par niveau, tableaux du référentiel, liens de référence, rappel actif, exercices écrits, correction des quiz, reprise d'erreurs, KPI, génération de fiches enseignant et validation des sauvegardes.
-- Test de reprise d'une sauvegarde v1 contenant historique, favoris, lecture et erreur : données conservées.
-- 8 000 calculs renouvelables vérifiés structurellement : trois choix distincts et présence de la réponse.
-- Archive contrôlée pour l'intégrité de ses fichiers.
+## Limites
 
-## À confirmer au déploiement
-Le navigateur Chromium local ne possède pas son exécutable attendu. Les tests de cette livraison sont des tests automatisés de logique JavaScript, pas un test complet sur un navigateur réel. À vérifier sur GitHub Pages : affichage desktop/mobile, navigation complète, installation, mise à niveau du cache, fonctionnement hors connexion et impression. Une relecture disciplinaire par des enseignants et des activités concrètes restent nécessaires. Le corpus ne revendique pas une exhaustivité de chacun des attendus officiels ni une couverture de toutes les langues et options disponibles au collège.
+Ces tests sont fonctionnels et structurels ; le moteur de navigateur local n'est pas disponible pour les essais visuels sur Chrome/Android/iOS. Une vérification réelle du rendu, de l'installation PWA, du hors connexion et de la pagination à l'impression reste à effectuer après déploiement. La feuille de style prévoit des adaptations jusqu'aux petits écrans et un mode A4, mais aucun label de conformité d'accessibilité ni d'homologation pédagogique n'est revendiqué. Les sujets sont des entraînements originaux et leurs barèmes nécessitent une appréciation humaine. Les fiches ne remplacent pas un manuel exhaustif ni une validation par des enseignants. La version est figée sur les référentiels 2026–2027.

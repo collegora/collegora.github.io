@@ -1,61 +1,64 @@
-# COLLÉGORA — version 0.3.0
+# COLLÉGORA — 1.0.0 FIXED
 
-## Nouveautés
+Plateforme pédagogique indépendante, gratuite et installable, pour réviser de la sixième à la troisième. Version de référence fonctionnelle du projet, en français. Aucune identité personnelle dans le code. Aucun compte, publicité, dépendance JavaScript ou police externe.
 
-- 324 fiches enrichies individuellement : méthode, erreur fréquente, application guidée, deux questions et réponses expliquées. Les identifiants restent stables.
-- Espace Brevet : deux sujets de mathématiques sur 20, un sujet de français sur 100, un sujet d’histoire-géographie /40 et EMC /20, trois modules de sciences /10 au choix (deux pour une épreuve), guide oral /20. Sujets d’entraînement inédits, non officiels. Impression séparée du sujet et du corrigé. Les barèmes sont indicatifs.
-- Référentiel DNB 2027 : https://www.education.gouv.fr/bo/2026/Hebdo4/MENE2623228N
-- Les contenus enrichis restent des supports de révision, non des manuels exhaustifs. Les données de progression antérieures sont conservées sur le même navigateur et domaine.
-- Deux nouveaux fichiers obligatoires : details.js et brevet.js. Déposer tous les fichiers à la racine du dépôt.
+## Mise à jour GitHub Pages
 
-Plateforme pédagogique indépendante, libre et gratuite de révision du collège, de la 6e à la 3e. Aucune identité personnelle dans le code, aucun compte, aucune dépendance externe.
+1. Dans la version précédente, aller dans **Paramètres > Exporter JSON** pour garder une sauvegarde privée.
+2. Décompresser le ZIP. Dans le dépôt `collegora/collegora.github.io`, cliquer sur **Add file > Upload files**.
+3. Déposer les **12 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
+4. Message du commit : `Version 1.0.0 FIXED - Refonte complete et outils pedagogiques`. Commit directement sur main.
+5. Attendre la fin du déploiement GitHub Pages. Ouvrir https://collegora.github.io/ et actualiser deux fois si nécessaire. Si l'ancienne interface reste affichée, fermer la PWA et tous ses onglets, puis rouvrir le site. Ne pas effacer les données du navigateur.
+6. Installer sur PC/Android via le navigateur compatible ; sur iPhone/iPad, depuis Safari, partager puis ajouter à l'écran d'accueil. Une fois le service worker installé et la mise en cache terminée, les ressources locales sont utilisables hors connexion.
 
-## Mise à jour depuis la version 0.1.0
+La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Une sauvegarde de la 0.3.0 peut être importée dans cette version.
 
-1. Décompresser l'archive.
-2. Sur le dépôt `collegora/collegora.github.io`, sélectionner Add file → Upload files.
-3. Déposer les **dix fichiers** de l'archive directement à la racine du dépôt. Les huit fichiers applicatifs et les deux documents seront mis à jour. Conserver le fichier LICENSE déjà présent.
-4. Commit directly to the main branch → Commit changes (message : Mise à jour COLLÉGORA 0.3.0).
-5. Attendre la fin du déploiement GitHub Pages dans Actions. Ouvrir https://collegora.github.io/ et actualiser la page. Si l'ancienne version apparaît, fermer les onglets et la PWA, puis rouvrir ; le service worker se met à jour lors de la navigation suivante. Ne pas effacer les données du site si vous souhaitez conserver votre progression.
-6. Sur navigateur compatible, installation depuis le bouton Installer ou le menu du navigateur ; sur iOS/iPadOS, Safari → Partager → Sur l'écran d'accueil.
+## Interface et fonctionnalités
 
-Le stockage local utilise toujours `collegora-v1`. Les identifiants des 88 anciennes fiches et de leurs questions n'ont pas changé. Exporter une sauvegarde JSON avant toute mise à jour reste conseillé.
+- Nouvelle identité graphique : vert forêt et fond clair, thème sombre, taille de texte standard ou agrandie, menu mobile.
+- Accueil avec progression réelle, reprise de la dernière fiche, classes et matières.
+- Recherche globale, filtres par niveau/matière/lecture/favoris, catalogue paginé.
+- Fiches structurées en connaissances, méthode, application, auto-vérification ; sommaire de navigation, notes personnelles sauvegardées localement, impression.
+- Quiz corrigés, séries de calculs générées localement, reprise des erreurs.
+- Cartes mémoire : rappel actif avec réponse masquée, puis auto-évaluation. Rappels après 1, 2, 4, 7 ou 14 jours selon les réponses ; les cartes dues sont prioritaires. Pas de notification système ni de tâche de fond.
+- Exercices écrits avec brouillon local et éléments de correction.
+- Tableau de bord par niveau et matière, historique réel des quiz, export CSV de cet historique, rappels mémoire et résultats auto-évalués de brevet.
+- Espace enseignant : 5, 10, 20, 30, 40 ou 50 questions, choix QCM/applications écrites/mixte, titre personnalisable, sélection multi-chapitres, nombre disponible affiché, corrigé imprimable séparé du sujet. Aucun doublon dans une fiche. Si le nombre disponible est inférieur à la demande, le générateur fournit les questions disponibles et l'indique.
+- Espace brevet : sujet et corrigé séparés, impression, barème indicatif, résultat déclaré par l'apprenant distinct des scores de quiz.
+- Export/import JSON, thème, taille du texte et réinitialisation des données locales.
 
-## Corpus de la version 0.3.0
-- **324 fiches**, soit 236 nouvelles fiches ; 648 questions de connaissances en QCM avec explications.
-- **25 exercices ouverts** guidés (calculs, rédaction, analyse, étude documentaire), corrigés ou critères de réussite, non comptabilisés automatiquement dans les KPI.
-- 81 fiches en 6e, 82 en 5e, 75 en 4e, 86 en 3e.
-- 18 catégories de classement : Mathématiques, Français, Histoire, Géographie, EMC, Anglais, Sciences/SVT, Physique-chimie, Technologie/numérique, Arts plastiques, Éducation musicale, EPS, Espagnol, Allemand, Histoire des arts, Médias et information, Vie affective et relationnelle, Méthodes et autonomie.
-- Programme de référence 2026–2027 : nouveau référentiel français et mathématiques en 6e et 5e, référentiel 2020 pour 4e et 3e ; nouveaux programmes EMC et technologie applicables aux quatre niveaux concernés selon leur périmètre. En sixième, sciences et technologie relèvent d'un enseignement commun ; les catégories ici facilitent la recherche. Langues : trois parcours proposés, espagnol et allemand accessibles en initiation dès la sixième.
-- Nouvelle rubrique Programmes : tableau interactif par matière et niveau (nombre réel de fiches, sans taux de couverture inventé), liens officiels et périmètre.
-- Catalogue filtrable et paginé, rappel actif avec corrigé masqué.
-- Les fonctionnalités de la v0.1.0 restent disponibles : favoris, progression, quiz par chapitre/matière, calculs renouvelables, reprise des erreurs, quiz transversal de troisième, générateur QCM enseignant et corrigé imprimable, thème clair/sombre et sauvegarde JSON.
+## Corpus
 
-## Périmètre pédagogique et limites
-Les fiches reposent sur des connaissances et repères scolaires, rédigés pour ce projet, et non sur la copie de manuels protégés. Les valeurs et situations des exercices sont des exemples pédagogiques explicitement proposés aux apprenants, pas des données d'activité fictives. L'application n'invente aucune progression initiale.
+324 fiches enrichies (81 en 6e, 82 en 5e, 75 en 4e, 86 en 3e), 648 QCM et 25 activités écrites. Catégories de classement : mathématiques, français, histoire, géographie, EMC, anglais, sciences/SVT, physique-chimie, technologie/numérique, arts plastiques, éducation musicale, EPS, espagnol, allemand, histoire des arts, médias et information, vie affective et relationnelle, méthodes et autonomie.
 
-Ce corpus de révision étendu couvre les grands domaines du collège pour les matières proposées. Il ne prétend pas être une transcription exhaustive de chaque attendu annuel, un manuel officiel, ni une validation institutionnelle. Les programmes thématiques varient selon les enseignements, le parcours choisi et la progression pédagogique. Les langues optionnelles autres que les trois proposées, les enseignements facultatifs (latin, grec, langues régionales, etc.), les adaptations territoriales et spécialisées, la pratique orale, les expériences scientifiques, la création artistique, l'écoute sonore, les activités EPS et les évaluations complètes nécessitent des ressources ou activités complémentaires. Une relecture par des enseignants est recommandée.
+Préparation au brevet général (session 2027) :
+- 2 sujets de mathématiques /20 ;
+- 2 sujets de français /100 ;
+- 2 sujets combinés histoire-géographie /40 et EMC /20 (notes distinctes) ;
+- 6 modules de sciences /10, deux par discipline (choisir deux disciplines différentes pour une épreuve complète d'une heure) ;
+- 1 guide d'oral avec grille /20.
 
-Le quiz transversal de 3e ne constitue pas un sujet officiel du DNB. Les exercices ouverts ne sont pas notés automatiquement : les critères permettent une auto-correction ou une correction accompagnée.
+Total : 13 ressources brevet originales (12 sujets/modules écrits, 1 guide oral). Les documents ne sont pas des annales officielles. Les jeux de données pédagogiques sont distincts des données mesurées. Les réponses ouvertes, les copies de brevet et la rédaction ne sont pas notées automatiquement. Les barèmes proposés sont indicatifs. L'oral nécessite un projet réel et un accompagnement adapté. Les contenus ne constituent pas une transcription exhaustive des programmes ni une validation institutionnelle ; une relecture disciplinaire par des enseignants est recommandée. L'application vise la série générale et les matières proposées ; elle ne couvre pas toutes les options ou les épreuves propres aux candidats individuels. La référence du programme reste l'année scolaire 2026–2027 : aucune actualisation automatique des programmes n'est effectuée.
 
-## Référentiels publics
-- Éduscol, année 2026–2027 : https://eduscol.education.gouv.fr/4356/enseigner-au-cycle-3 et https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4
-- BO du 17 avril 2025, français et mathématiques cycle 3 : https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A
-- BO du 5 mars 2026, français et mathématiques cycle 4 : https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A (5e en 2026, 4e en 2027, 3e en 2028)
-- Histoire-géographie : https://eduscol.education.gouv.fr/4791/ressources-d-accompagnement-du-programme-d-histoire-et-geographie-au-cycle-3 et https://eduscol.education.gouv.fr/5730/ressources-d-accompagnement-du-programme-d-histoire-geographie-au-cycle-4
-- Sciences et technologie : https://eduscol.education.gouv.fr/6878/ressources-d-accompagnement-du-programme-de-sciences-et-technologie-au-cycle-3 et https://eduscol.education.gouv.fr/5745/ressources-d-accompagnement-du-programme-de-technologie-au-cycle-4
-- Langues : https://eduscol.education.gouv.fr/4758/ressources-d-accompagnement-pour-les-langues-vivantes-etrangeres-et-regionales-au-college
-- EMC : https://eduscol.education.gouv.fr/4752/ressources-d-accompagnement-pour-l-enseignement-moral-et-civique-au-college
-- EMI : https://eduscol.education.gouv.fr/4704/education-aux-medias-et-l-information
-- EVARS : https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A
-- Histoire des arts : https://eduscol.education.gouv.fr/5727/ressources-d-accompagnement-du-programme-d-histoire-des-arts-au-cycle-4
+## Sources publiques
 
-## Confidentialité
-Aucun compte ni outil de suivi. Les préférences, l'historique, les erreurs, les favoris et les fiches lues sont stockés sur l'appareil (localStorage). Les brouillons ouverts ne sont pas enregistrés. La sauvegarde JSON est manuelle. Ne pas publier de sauvegarde sur le dépôt public. L'hébergeur peut traiter les journaux techniques selon ses conditions. Le nom de l'organisation est neutre mais le pseudonyme ou profil du contributeur peuvent rester visibles sur GitHub.
+- Éduscol, cycles 3 et 4 : https://eduscol.education.gouv.fr/4356/enseigner-au-cycle-3 et https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4
+- BO 2025, français/mathématiques cycle 3 : https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A
+- BO 2026, français/mathématiques cycle 4 : https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A
+- Ressources DNB : https://www.education.gouv.fr/bo/2026/Hebdo4/MENE2623228N et https://eduscol.education.gouv.fr/5607/les-epreuves-du-dnb
+- Eurodistrict Strasbourg-Ortenau (exemple de mobilité transfrontalière, sujet B) : https://www.eurodistrict.eu/fr/node/55
+- Liens par discipline accessibles depuis les fiches et rubrique Programmes. En sixième, sciences et technologie relèvent d'un enseignement commun ; les catégories facilitent la recherche. Les langues comprennent anglais, espagnol et allemand, avec initiation dès la sixième.
+
+## Confidentialité et stockage
+
+Progression, historique, favoris, préférences, notes, brouillons, cartes mémoire et résultats auto-évalués sont conservés dans le navigateur de l'utilisateur. Ils ne sont pas envoyés par l'application à un serveur et ne sont pas synchronisés automatiquement. Ne pas saisir de données sensibles dans les zones libres, notamment sur un poste partagé. Le bouton de réinitialisation supprime la progression et les contenus personnels locaux de cette application. Une sauvegarde JSON est nécessaire pour changer d'appareil et reste nécessaire avant d'effacer le stockage du navigateur. Ne pas publier de sauvegarde sur le dépôt GitHub public. L'hébergeur peut traiter les journaux techniques de connexion selon ses propres conditions, et les contributions au dépôt peuvent afficher le pseudonyme ou profil GitHub de leur auteur.
 
 ## Maintenance
-- `content.js` : corpus, catégories, questions et exercices ouverts. Conserver les identifiants des fiches existantes en ajoutant les nouvelles à la fin ; ne pas réordonner les appels add().
-- `app.js` : navigation, progression, sources et activités.
-- `style.css` : interface, mobile, impression.
-- `manifest.webmanifest`, `sw.js`, icônes : installation et hors connexion. Augmenter le nom du cache à chaque publication.
-- Le dépôt conserve sa licence MIT existante. Projet non affilié à l'Éducation nationale.
+
+- index.html : structure, en-tête, navigation ; style.css : système graphique, mobile, impression.
+- content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID.
+- brevet.js : sujets et corrigés originaux ; app.js : interface et fonctions.
+- manifest.webmanifest, sw.js, deux icônes PNG : installation et cache versionné.
+- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.0.
+- Voir VERIFICATION.md pour les vérifications et les limites des tests.
+- Projet indépendant non affilié à l'Éducation nationale. Conserver la licence MIT du dépôt.
