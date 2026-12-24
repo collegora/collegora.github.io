@@ -1,3 +1,16 @@
+# COLLÉGORA 1.0.2 — vérifications
+
+- Version combinant la refonte visuelle 1.0.1 et l'enrichissement pédagogique.
+- Exécution avec DOM simulé : 10 écrans, 325 fiches, 325 compléments méthodologiques, 325 approfondissements avec question ouverte et correction, 650 QCM, 13 ressources brevet.
+- L'ensemble des fiches rend le cours approfondi et l'exercice corrigé ; la fiche supplémentaire présente les dix chapitres du guide brevet.
+- Banque enseignant : 650 QCM, 650 applications écrites, 1 300 questions distinctes en mode mixte ; sélection jusqu'à 50 selon disponibilité.
+- Les identifiants antérieurs et la clé de stockage de progression sont conservés.
+- Contrôles de syntaxe, validité des données et cohérence du cache et des ressources.
+- Aucun test de rendu graphique réel, d'installation PWA ou d'impression dans le navigateur local. Tester après le déploiement.
+- Contenus originaux préparés à partir des référentiels publics, sans validation disciplinaire indépendante ni garantie d'exhaustivité. Les sujets blancs ne sont pas des annales officielles.
+
+## Vérifications de la version 1.0.0 (conservées)
+
 # COLLÉGORA 1.0.0 — compte rendu de vérification
 
 ## Tests réalisés

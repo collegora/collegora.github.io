@@ -481,3 +481,12 @@ const ACTIVITIES=[
 ["3e","physique","Consommation d'énergie","Un appareil de 800 W fonctionne 45 min par jour pendant 5 jours. Calcule l'énergie consommée en kWh dans ce modèle à puissance constante.","800 W=0,8 kW ; 45 min=0,75 h ; durée totale=3,75 h. E=0,8×3,75=3 kWh.","Conversions, durée totale, formule et unité."],
 ["3e","espagnol","Exprimer opinion et projet","Traduis : À mon avis, les transports publics sont utiles. Demain, je prendrai le train parce que je veux voyager.","En mi opinión, el transporte público es útil (variante : los transportes públicos son útiles). Mañana tomaré el tren porque quiero viajar.","Opinion, accord, futur, connecteur porque."]
 ];
+
+// Fiche transversale de préparation au DNB, session 2027, série générale.
+add("3e","methode","Méthodologie complète du brevet","Organiser ses révisions, comprendre les épreuves, s'entraîner et gérer le jour de l'examen.",
+"Le DNB récompense les connaissances, la compréhension, la justification et la qualité de l'expression. Les candidats scolaires obtiennent une note finale sur 20 associant contrôle continu (40 %) et épreuves terminales (60 %). | Lire chaque consigne et repérer le verbe d'action : relever, expliquer, justifier, démontrer, comparer. Adapter la réponse à ce verbe. | Préparer les épreuves avec des sujets blancs chronométrés et une correction active : identifier la cause de chaque erreur, revoir la notion, puis résoudre une nouvelle question sans aide. | Pour une réponse construite, annoncer l'idée, l'étayer par des faits, des calculs ou un document, puis répondre explicitement à la question. | Réserver quelques minutes à une relecture ciblée : oublis, unités, cohérence, accords et numérotation.",
+"En mathématiques, si une question demande de justifier que deux longueurs sont égales, une mesure sur le dessin ne suffit pas : préciser les données, citer la propriété applicable, effectuer le raisonnement et conclure.",
+[
+["Quel réflexe adopter devant une consigne « justifier » ?","Présenter une preuve ou des arguments pertinents","Donner uniquement le résultat","Recopier intégralement l'énoncé","Une justification rend le raisonnement vérifiable : elle doit relier les données à la conclusion."],
+["Que faut-il faire après un sujet blanc ?","Analyser les erreurs puis refaire un exercice comparable","Retenir uniquement sa note","Relire le corrigé une seule fois","L'analyse des erreurs permet de cibler les révisions ; le nouvel exercice vérifie que la méthode est acquise."]
+]);
