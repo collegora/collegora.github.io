@@ -1,3 +1,15 @@
+# Vérification — version 0.3.0
+
+- JavaScript : syntaxe app.js, brevet.js et details.js ; exécution commune dans Node avec simulation DOM minimale.
+- 324 identifiants de fiches et 324 compléments uniques ; aucune fiche manquante ou orpheline.
+- 648 QCM conservés, 25 activités écrites conservées.
+- 324 rendus de fiches, 8 rendus de sujets et 8 rendus de corrigés réussis ; aucun corrigé injecté dans le rendu sujet.
+- Somme des points contrôlée pour chaque partie ; mathématiques A et B /20, français /100, histoire-géographie /40 + EMC /20, sciences /10 par discipline, oral /20.
+- Références officielles et données pédagogiques construites explicitement distinguées.
+- Les vérifications sont structurelles ; pas de validation par des enseignants ni de test visuel sur appareils physiques. Tester l’impression sur PC et l’ouverture hors connexion après déploiement.
+- Le stockage local conserve sa clé et son schéma. Les sujets ne sont pas notés automatiquement.
+
+## Contrôles précédents (0.2.0)
 # Vérification — version 0.2.0
 
 ## Résultats réalisés

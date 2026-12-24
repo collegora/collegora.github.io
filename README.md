@@ -1,4 +1,13 @@
-# COLLÉGORA — version 0.2.0
+# COLLÉGORA — version 0.3.0
+
+## Nouveautés
+
+- 324 fiches enrichies individuellement : méthode, erreur fréquente, application guidée, deux questions et réponses expliquées. Les identifiants restent stables.
+- Espace Brevet : deux sujets de mathématiques sur 20, un sujet de français sur 100, un sujet d’histoire-géographie /40 et EMC /20, trois modules de sciences /10 au choix (deux pour une épreuve), guide oral /20. Sujets d’entraînement inédits, non officiels. Impression séparée du sujet et du corrigé. Les barèmes sont indicatifs.
+- Référentiel DNB 2027 : https://www.education.gouv.fr/bo/2026/Hebdo4/MENE2623228N
+- Les contenus enrichis restent des supports de révision, non des manuels exhaustifs. Les données de progression antérieures sont conservées sur le même navigateur et domaine.
+- Deux nouveaux fichiers obligatoires : details.js et brevet.js. Déposer tous les fichiers à la racine du dépôt.
+
 Plateforme pédagogique indépendante, libre et gratuite de révision du collège, de la 6e à la 3e. Aucune identité personnelle dans le code, aucun compte, aucune dépendance externe.
 
 ## Mise à jour depuis la version 0.1.0
@@ -6,13 +15,13 @@ Plateforme pédagogique indépendante, libre et gratuite de révision du collèg
 1. Décompresser l'archive.
 2. Sur le dépôt `collegora/collegora.github.io`, sélectionner Add file → Upload files.
 3. Déposer les **dix fichiers** de l'archive directement à la racine du dépôt. Les huit fichiers applicatifs et les deux documents seront mis à jour. Conserver le fichier LICENSE déjà présent.
-4. Commit directly to the main branch → Commit changes (message : Mise à jour COLLÉGORA 0.2.0).
+4. Commit directly to the main branch → Commit changes (message : Mise à jour COLLÉGORA 0.3.0).
 5. Attendre la fin du déploiement GitHub Pages dans Actions. Ouvrir https://collegora.github.io/ et actualiser la page. Si l'ancienne version apparaît, fermer les onglets et la PWA, puis rouvrir ; le service worker se met à jour lors de la navigation suivante. Ne pas effacer les données du site si vous souhaitez conserver votre progression.
 6. Sur navigateur compatible, installation depuis le bouton Installer ou le menu du navigateur ; sur iOS/iPadOS, Safari → Partager → Sur l'écran d'accueil.
 
 Le stockage local utilise toujours `collegora-v1`. Les identifiants des 88 anciennes fiches et de leurs questions n'ont pas changé. Exporter une sauvegarde JSON avant toute mise à jour reste conseillé.
 
-## Corpus de la version 0.2.0
+## Corpus de la version 0.3.0
 - **324 fiches**, soit 236 nouvelles fiches ; 648 questions de connaissances en QCM avec explications.
 - **25 exercices ouverts** guidés (calculs, rédaction, analyse, étude documentaire), corrigés ou critères de réussite, non comptabilisés automatiquement dans les KPI.
 - 81 fiches en 6e, 82 en 5e, 75 en 4e, 86 en 3e.
