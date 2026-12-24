@@ -1,4 +1,4 @@
-# COLLÉGORA — 1.0.2 — édition pédagogique et visuelle
+# COLLÉGORA — 1.0.3 — chapitres structurés et cahier d’exercices
 
 Plateforme pédagogique indépendante, gratuite et installable, pour réviser de la sixième à la troisième. Version de référence fonctionnelle du projet, en français. Aucune identité personnelle dans le code. Aucun compte, publicité, dépendance JavaScript ou police externe.
 
@@ -6,19 +6,19 @@ Plateforme pédagogique indépendante, gratuite et installable, pour réviser de
 
 1. Dans la version précédente, aller dans **Paramètres > Exporter JSON** pour garder une sauvegarde privée.
 2. Décompresser le ZIP. Dans le dépôt `collegora/collegora.github.io`, cliquer sur **Add file > Upload files**.
-3. Déposer les **13 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
-4. Message du commit : `COLLÉGORA 1.0.2 - Cours approfondis`. Commit directement sur main.
+3. Déposer les **14 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
+4. Message du commit : `COLLÉGORA 1.0.3 - Refonte des chapitres`. Commit directement sur main.
 5. Attendre la fin du déploiement GitHub Pages. Ouvrir https://collegora.github.io/ et actualiser deux fois si nécessaire. Si l'ancienne interface reste affichée, fermer la PWA et tous ses onglets, puis rouvrir le site. Ne pas effacer les données du navigateur.
 6. Installer sur PC/Android via le navigateur compatible ; sur iPhone/iPad, depuis Safari, partager puis ajouter à l'écran d'accueil. Une fois le service worker installé et la mise en cache terminée, les ressources locales sont utilisables hors connexion.
 
-La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 et 1.0.0 sont compatibles.
+La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 1.0.2 sont compatibles. Les réponses aux exercices et auto-évaluations de chapitre sont désormais incluses dans les exports JSON.
 
 ## Interface et fonctionnalités
 
 - Nouvelle identité graphique : crème, terre cuite et prune, thème sombre assorti, accueil à typographie éditoriale, icônes et cartes retravaillées, taille de texte standard ou agrandie, menu mobile.
 - Accueil avec progression réelle, reprise de la dernière fiche, classes et matières.
 - Recherche globale, filtres par niveau/matière/lecture/favoris, catalogue paginé.
-- Fiches structurées en connaissances, cours approfondi, méthode, application guidée, exercice approfondi corrigé et auto-vérification ; sommaire de navigation, notes personnelles sauvegardées localement, impression.
+- 325 dossiers avec trois vues séparées Cours / Exercices / Corrigés. Cours et méthodes lisibles, cas résolus, navigation par chapitre, espace de réponse écrite sauvegardé localement, auto-évaluation déclarative et impression du cours, des exercices seuls, des corrigés ou du dossier complet. 47 dossiers disposent en plus de nouvelles sections rédigées et de situations à résoudre couvrant les 18 familles de matières.
 - Quiz corrigés, séries de calculs générées localement, reprise des erreurs.
 - Cartes mémoire : rappel actif avec réponse masquée, puis auto-évaluation. Rappels après 1, 2, 4, 7 ou 14 jours selon les réponses ; les cartes dues sont prioritaires. Pas de notification système ni de tâche de fond.
 - Exercices écrits avec brouillon local et éléments de correction.
@@ -29,7 +29,7 @@ La clé localStorage `collegora-v1` et les identifiants des fiches et questions 
 
 ## Corpus
 
-325 fiches enrichies (81 en 6e, 82 en 5e, 75 en 4e, 87 en 3e), 650 QCM, 650 applications écrites intégrées aux fiches (dont 325 exercices approfondis) et 25 activités écrites distinctes. Catégories de classement : mathématiques, français, histoire, géographie, EMC, anglais, sciences/SVT, physique-chimie, technologie/numérique, arts plastiques, éducation musicale, EPS, espagnol, allemand, histoire des arts, médias et information, vie affective et relationnelle, méthodes et autonomie.
+325 fiches enrichies (81 en 6e, 82 en 5e, 75 en 4e, 87 en 3e), 650 QCM, 697 applications écrites intégrées aux fiches (325 applications guidées, 325 exercices approfondis et 47 situations supplémentaires) et 25 activités écrites distinctes. Catégories de classement : mathématiques, français, histoire, géographie, EMC, anglais, sciences/SVT, physique-chimie, technologie/numérique, arts plastiques, éducation musicale, EPS, espagnol, allemand, histoire des arts, médias et information, vie affective et relationnelle, méthodes et autonomie.
 
 Préparation au brevet général (session 2027) :
 - 2 sujets de mathématiques /20 ;
@@ -56,9 +56,9 @@ Progression, historique, favoris, préférences, notes, brouillons, cartes mémo
 ## Maintenance
 
 - index.html : structure, en-tête, navigation ; style.css : système graphique, mobile, impression.
-- content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet.
+- content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet ; dossiers.js : 47 compléments supplémentaires.
 - brevet.js : sujets et corrigés originaux ; app.js : interface et fonctions.
 - manifest.webmanifest, sw.js, deux icônes PNG : installation et cache versionné.
-- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.2.
+- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.3.
 - Voir VERIFICATION.md pour les vérifications et les limites des tests.
 - Projet indépendant non affilié à l'Éducation nationale. Conserver la licence MIT du dépôt.
