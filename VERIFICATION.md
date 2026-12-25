@@ -1,3 +1,25 @@
+# COLLÉGORA 2.1.0 — vérification de l’édition illustrée
+
+- 18 images documentaires téléchargées depuis leurs pages de fichiers Wikimedia Commons, licences et crédits contrôlés ; planches-contact inspectées visuellement. Les JPEG sont réduits/compressés, sans génération d’image IA. Les 17 figures techniques ont été tracées d’après les données pédagogiques et inspectées. Les 25 tableaux reproduisent les données originales explicitement signalées.
+- Vérification JavaScript et tests Node avec DOM et stockage simulés : 325 chapitres × 3 vues, 422 activités × 3 vues, 13 ressources brevet × 2 vues (2 267 vues). Identifiants HTML uniques et alternatives textuelles des images. Test d’ouverture d’une photo, d’une figure, d’un tableau, d’un sujet et d’un corrigé, sauvegarde de brouillon, recherche, génération de 50 questions.
+- Les sept fichiers de contenu initial restent identiques à la version 2.0.0. La clé `collegora-v1` et les identifiants d’exercices sont maintenus.
+- Les images sont intégrées à la ressource locale versionnée et au cache PWA, sans requêtes d’image tierces. Les liens source/licence sont externes et actionnés par l’utilisateur.
+- Le navigateur graphique local est indisponible : la présentation finale sur écran mobile et l’impression A4/PDF, ainsi que l’installation hors connexion, restent à vérifier après déploiement. Pas de relecture disciplinaire indépendante.
+
+## Versions précédentes
+
+# COLLÉGORA 2.0.0 — vérification de la version de référence
+
+- Vérification syntaxique JavaScript ; conservation à l’identique des sept fichiers de contenu pédagogique.
+- Tests Node.js avec DOM et stockage simulés : initialisation, 325 chapitres × 3 vues, 697 questions intégrées, 650 QCM, 422 ressources, 1 226 questions écrites, 72 dossiers sur 20, 13 ressources brevet, progression et reprise des données antérieures.
+- Recherche croisée (ex. Pythagore), concordance avec le filtre de la bibliothèque, liens directs vers les chapitres, activités, sujets du brevet et résultats de recherche, retour aux bibliothèques si l’identifiant est inconnu.
+- Générateur enseignant : 50 questions distinctes, séparation du sujet et de la correction (aucune correction dans le sujet), versions imprimables. Le dialogue d’impression réel n’a pas été exécuté.
+- Analyse HTML des 1 266 vues d’activités : aucun identifiant dupliqué, aucune section de correction dans les sujets.
+- Vérification des références du manifeste, des scripts et du cache (version 2.0.0), maintien de l’identifiant de la PWA et de la clé de stockage. Le fonctionnement réel du nouveau service worker, l’impression et le rendu sur navigateur graphique sont à vérifier après déploiement.
+- Les contenus de la 1.0.5 restent inchangés ; aucune validation disciplinaire indépendante ou approbation institutionnelle n’est revendiquée.
+
+## Contrôles précédents
+
 # COLLÉGORA 1.0.5 — dossiers d’évaluation complets
 
 - 72 dossiers pédagogiques couvrent les 4 niveaux et les 18 catégories. Chacun dispose de deux documents de travail, de compétences annoncées, de 7 questions, de 7 corrigés et de 7 répartitions de points. Total 504 questions, dont 288 nouvelles, barème 10 + 10 = 20 par dossier.

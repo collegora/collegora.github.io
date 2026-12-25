@@ -2,22 +2,23 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#352536"><meta name="description" content="COLLÉGORA, plateforme libre de révision du collège, de la 6e à la 3e.">
-<link rel="manifest" href="manifest.webmanifest?v=1.0.5"><link rel="icon" href="icon-192.png?v=1.0.5"><link rel="apple-touch-icon" href="icon-192.png?v=1.0.5"><link rel="stylesheet" href="style.css?v=1.0.5">
+<meta name="theme-color" content="#fffdfa"><meta name="description" content="COLLÉGORA, plateforme libre de révision du collège, de la 6e à la 3e.">
+<link rel="manifest" href="manifest.webmanifest?v=2.1.0"><link rel="icon" href="icon-192.png?v=2.1.0"><link rel="apple-touch-icon" href="icon-192.png?v=2.1.0"><link rel="stylesheet" href="style.css?v=2.1.0">
 <title>COLLÉGORA — Réviser le collège</title>
-<script src="content.js?v=1.0.5" defer></script><script src="details.js?v=1.0.5" defer></script><script src="approfondissements.js?v=1.0.5" defer></script><script src="dossiers.js?v=1.0.5" defer></script><script src="ateliers.js?v=1.0.5" defer></script><script src="evaluations.js?v=1.0.5" defer></script><script src="brevet.js?v=1.0.5" defer></script><script src="app.js?v=1.0.5" defer></script>
+<script src="content.js?v=2.1.0" defer></script><script src="details.js?v=2.1.0" defer></script><script src="approfondissements.js?v=2.1.0" defer></script><script src="dossiers.js?v=2.1.0" defer></script><script src="ateliers.js?v=2.1.0" defer></script><script src="evaluations.js?v=2.1.0" defer></script><script src="brevet.js?v=2.1.0" defer></script><script src="illustrations.js?v=2.1.0" defer></script><script src="app.js?v=2.1.0" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="site-shell">
 <header class="site-header"><div class="header-inner">
-<button class="brand" data-page="home" aria-label="COLLÉGORA — accueil"><img src="icon-192.png?v=1.0.5" alt="" width="44" height="44"><span><strong>COLLÉGORA</strong><small>Réviser le collège</small></span></button>
-<form id="globalSearch" class="global-search" role="search"><label class="sr" for="globalQuery">Rechercher une fiche</label><input id="globalQuery" type="search" placeholder="Rechercher une notion, une matière…" required maxlength="160"><button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">⌕</span></button></form>
+<button class="brand" data-page="home" aria-label="COLLÉGORA — accueil"><img src="icon-192.png?v=2.1.0" alt="" width="44" height="44"><span><strong>COLLÉGORA</strong><small>Réviser le collège</small></span></button>
+<form id="globalSearch" class="global-search" role="search"><label class="sr" for="globalQuery">Rechercher un cours ou un exercice</label><input id="globalQuery" type="search" placeholder="Rechercher un cours, un exercice…" required maxlength="160"><button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">⌕</span></button></form>
 <div class="head-actions"><span id="connection" class="connection" role="status"></span><button id="theme" class="outline icon-button" aria-label="Changer le thème">◐</button><button id="install" class="primary">Installer</button><button id="menuToggle" class="outline menu-toggle" aria-controls="nav" aria-expanded="false">Menu</button></div>
 </div></header>
 <nav aria-label="Navigation principale" id="nav"></nav>
+<div id="updateNotice" class="update-notice no-print" role="status" hidden>Une nouvelle version est prête. <button data-reload-app="yes">Actualiser</button></div>
 <main id="main" tabindex="-1"></main>
-<footer><div><strong>COLLÉGORA</strong> <span>v1.0.5</span></div><div>Projet pédagogique indépendant · <button class="link" data-page="about">À propos et sources</button></div></footer>
+<footer><div><strong>COLLÉGORA</strong> <span>v2.1.0</span></div><div class="footer-links"><span>Projet pédagogique indépendant</span><button class="link" data-page="programme">Programmes</button><button class="link" data-page="about">À propos et sources</button><button class="link" data-page="settings">Paramètres</button></div></footer>
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>Activez JavaScript pour utiliser les cours et exercices interactifs.</noscript>

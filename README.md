@@ -1,17 +1,35 @@
-# COLLÉGORA — 1.0.5 — dossiers d’évaluation complets
+# COLLÉGORA — 2.1.0 — édition illustrée et supports d’exercices
 
 Plateforme pédagogique indépendante, gratuite et installable, pour réviser de la sixième à la troisième. Version de référence fonctionnelle du projet, en français. Aucune identité personnelle dans le code. Aucun compte, publicité, dépendance JavaScript ou police externe.
+
+## Version 2.1.0 — édition illustrée
+
+Les 325 chapitres, 650 QCM, 1 226 exercices écrits et 13 ressources brevet restent identiques sur le fond. Toutes les vues d’exercices écrits adoptent une présentation éditoriale : énoncé lisible, numérotation, consignes, zone de rédaction, brouillon et espace papier. Les supports enseignants et les sujets blancs utilisent également une présentation plus structurée.
+
+- 18 photographies et documents authentiques provenant de Wikimedia Commons, associés à 21 chapitres et à 4 dossiers de travail. Aucun générateur d’images IA n’a été utilisé. Sources, crédits et licences d’origine sont affichés sous les documents et dans l’écran Crédits des images ; voir également `CREDITS_IMAGES.md`.
+- 17 figures techniques tracées d’après les données des exercices (géométrie, circuits, graphiques et échelle de pH), intégrées aux cours, exercices et sujets concernés. Ce sont des schémas de travail, non des photographies et non des données expérimentales supplémentaires.
+- 25 tableaux de données issus des documents existants. Les documents originaux et leurs indications de simulation restent visibles ; les tableaux ne remplacent pas les consignes.
+- Images intégrées dans `illustrations.js` : aucun chargement externe des pixels, fonctionnement hors connexion après mise en cache PWA. L’ouverture volontaire d’un lien de crédit requiert internet.
+- Données locales, favoris, auto-évaluations et brouillons préservés.
+
+## Version 2.0.0
+
+Refonte générale de l’interface : accueil, navigation, recherche croisée entre cours et exercices, bibliothèque, tableau de bord, espace enseignants et préparation au brevet. Identité visuelle crème, terre cuite et brun, mode sombre et mise en page responsive. Les contenus pédagogiques de la version 1.0.5 sont intégralement conservés, sans ajouter artificiellement des fiches ou des questions.
+
+Les liens directs permettent d’ouvrir un chapitre, un dossier d’exercices ou un sujet blanc. Le tableau de bord distingue les résultats automatiques des quiz et les auto-évaluations écrites. Le générateur enseignant sépare les vues sujet et corrigé et permet d’imprimer les deux ensemble. Le cache PWA est versionné et un message d’actualisation apparaît lorsqu’une nouvelle version prend le contrôle d’une session déjà ouverte.
+
+Cette version est la version de référence du projet indépendant COLLÉGORA ; elle ne constitue pas une homologation de l’Éducation nationale. Une relecture disciplinaire par des enseignants reste recommandée avant une diffusion institutionnelle.
 
 ## Mise à jour GitHub Pages
 
 1. Dans la version précédente, aller dans **Paramètres > Exporter JSON** pour garder une sauvegarde privée.
 2. Décompresser le ZIP. Dans le dépôt `collegora/collegora.github.io`, cliquer sur **Add file > Upload files**.
-3. Déposer les **16 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
-4. Message du commit : `COLLÉGORA 1.0.5 - Dossiers complets`. Commit directement sur main.
+3. Déposer les **19 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
+4. Message du commit : `COLLÉGORA 2.1.0 - Édition illustrée`. Commit directement sur main.
 5. Attendre la fin du déploiement GitHub Pages. Ouvrir https://collegora.github.io/ et actualiser deux fois si nécessaire. Si l'ancienne interface reste affichée, fermer la PWA et tous ses onglets, puis rouvrir le site. Ne pas effacer les données du navigateur.
 6. Installer sur PC/Android via le navigateur compatible ; sur iPhone/iPad, depuis Safari, partager puis ajouter à l'écran d'accueil. Une fois le service worker installé et la mise en cache terminée, les ressources locales sont utilisables hors connexion.
 
-La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 1.0.4 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON. Les ateliers précédemment terminés restent enregistrés mais sont indiqués en cours jusqu’à ce que l’utilisateur valide leur nouvelle partie B ; les trois premières réponses sont conservées.
+La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 2.0.0 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON. Les ateliers précédemment terminés restent enregistrés mais sont indiqués en cours jusqu’à ce que l’utilisateur valide leur nouvelle partie B ; les trois premières réponses sont conservées.
 
 ## Interface et fonctionnalités
 
@@ -59,6 +77,6 @@ Progression, historique, favoris, préférences, notes, brouillons, cartes mémo
 - content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet ; dossiers.js : 47 compléments supplémentaires ; ateliers.js : 72 ateliers originaux couvrant les 72 couples classe/matière ; evaluations.js : extensions en deux parties, compétences et barèmes détaillés sur 20.
 - brevet.js : sujets et corrigés originaux ; app.js : interface et fonctions.
 - manifest.webmanifest, sw.js, deux icônes PNG : installation et cache versionné.
-- Les URL des scripts et styles et le nom du cache sont versionnés en 1.0.5.
+- Les URL des scripts et styles et le nom du cache sont versionnés en 2.1.0.
 - Voir VERIFICATION.md pour les vérifications et les limites des tests.
 - Projet indépendant non affilié à l'Éducation nationale. Conserver la licence MIT du dépôt.
