@@ -24,3 +24,7 @@ Les photos et reproductions ci-dessous sont de véritables documents, téléchar
 | [Eiffel Tower from Champ-de-Mars.jpg](https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Champ-de-Mars.jpg) | Commonists | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 Les images sont intégrées à `illustrations.js` sous forme de données JPEG locales. Aucun chargement de photographie ni envoi de contenu utilisateur à un service externe n’est nécessaire. Les liens ne sont ouverts que si l’utilisateur consulte la source ou la licence.
+
+## Annexe de brevet blanc, version 2.2.0
+
+Fond de carte de France : Natural Earth, données vectorielles 1:50m, domaine public. Projection simplifiée et sélection du territoire dans le PDF du sujet HG-A. [Conditions de réutilisation](https://www.naturalearthdata.com/about/terms-of-use/) · [Données](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson). Aucune image IA.

@@ -1,6 +1,20 @@
-# COLLÉGORA — 2.1.0 — édition illustrée et supports d’exercices
+# COLLÉGORA — 2.2.0 — brevet blanc en conditions d’examen
 
 Plateforme pédagogique indépendante, gratuite et installable, pour réviser de la sixième à la troisième. Version de référence fonctionnelle du projet, en français. Aucune identité personnelle dans le code. Aucun compte, publicité, dépendance JavaScript ou police externe.
+
+## Version 2.2.0 — brevet blanc
+
+La présentation des épreuves de la série générale est revue d’après la note de service du 11 septembre 2026 publiée au BO spécial n° 4 du 17 septembre 2026, applicable dès la session 2027. Les 44 PDF natifs A4 (96 pages) sont intégrés dans `brevet-pdf.js` et disponibles hors connexion après installation du cache. Les 19 parcours comprennent 13 ressources originales (contenus préexistants, avec ajustements), plus six combinaisons de deux modules scientifiques A/B déjà présents. Il ne s’agit pas de 19 sujets inédits.
+
+- Mathématiques : 20 min sans calculatrice (6 points), puis 1 h 40 avec calculatrice (14 points, dont 2 pour la rédaction) ; deux livrets et deux copies séparées.
+- Français : 1 h 10 de travail sur le texte (50 points), 20 min de dictée (10 points), 1 h 30 de rédaction (40 points). Trois phases distinctes, deux livrets candidats ; texte de dictée réservé au surveillant et deux sujets de rédaction au choix.
+- Histoire-géographie/EMC : 2 h, barèmes distincts sur 40 et 20. Une annexe cartographique à rendre pour le sujet A, fond Natural Earth.
+- Sciences : 1 h pour deux disciplines, sur 20 (10 par discipline). Six combinaisons proposées ; les modules individuels restent accessibles pour travailler 30 min.
+- Oral individuel : 5 min d’exposé puis 10 min d’entretien, grille du jury distincte.
+- Chaque PDF indique les consignes, le temps, le matériel autorisé, le barème et la pagination. Les corrigés, critères et documents surveillant/jury sont séparés.
+- Chronomètre par phase et aperçu candidat, verrouillage des autres phases et corrigés pendant le comptage. Le chronomètre est local, non persistant après rechargement ; il ne constitue pas un dispositif de surveillance ou de sécurité. Un adulte doit distribuer les documents et surveiller les copies. Les notes demeurent déclaratives.
+
+Les sujets d’entraînement sont indépendants : pas de logo ministériel ni de prétention à l’origine ou à la validation officielle. Les cours, activités et illustrations de la version 2.1.0 restent disponibles sans modification.
 
 ## Version 2.1.0 — édition illustrée
 
@@ -24,12 +38,12 @@ Cette version est la version de référence du projet indépendant COLLÉGORA ; 
 
 1. Dans la version précédente, aller dans **Paramètres > Exporter JSON** pour garder une sauvegarde privée.
 2. Décompresser le ZIP. Dans le dépôt `collegora/collegora.github.io`, cliquer sur **Add file > Upload files**.
-3. Déposer les **19 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
-4. Message du commit : `COLLÉGORA 2.1.0 - Édition illustrée`. Commit directement sur main.
+3. Déposer les **20 fichiers** du ZIP directement à la racine (pas le ZIP ni le dossier parent). Remplacer les fichiers du même nom. Conserver les autres fichiers existants, notamment la licence du dépôt.
+4. Message du commit : `COLLÉGORA 2.2.0 - Brevet blanc`. Commit directement sur main.
 5. Attendre la fin du déploiement GitHub Pages. Ouvrir https://collegora.github.io/ et actualiser deux fois si nécessaire. Si l'ancienne interface reste affichée, fermer la PWA et tous ses onglets, puis rouvrir le site. Ne pas effacer les données du navigateur.
 6. Installer sur PC/Android via le navigateur compatible ; sur iPhone/iPad, depuis Safari, partager puis ajouter à l'écran d'accueil. Une fois le service worker installé et la mise en cache terminée, les ressources locales sont utilisables hors connexion.
 
-La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 2.0.0 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON. Les ateliers précédemment terminés restent enregistrés mais sont indiqués en cours jusqu’à ce que l’utilisateur valide leur nouvelle partie B ; les trois premières réponses sont conservées.
+La clé localStorage `collegora-v1` et les identifiants des fiches et questions de la 0.3.0 sont conservés. Les sauvegardes des versions 0.3.0 à 2.1.0 sont compatibles. Les réponses aux chapitres et ateliers, auto-évaluations et activités marquées terminées sont incluses dans les exports JSON. Les ateliers précédemment terminés restent enregistrés mais sont indiqués en cours jusqu’à ce que l’utilisateur valide leur nouvelle partie B ; les trois premières réponses sont conservées.
 
 ## Interface et fonctionnalités
 
@@ -53,10 +67,10 @@ Préparation au brevet général (session 2027) :
 - 2 sujets de mathématiques /20 ;
 - 2 sujets de français /100 ;
 - 2 sujets combinés histoire-géographie /40 et EMC /20 (notes distinctes) ;
-- 6 modules de sciences /10, deux par discipline (choisir deux disciplines différentes pour une épreuve complète d'une heure) ;
+- 6 modules de sciences /10, deux par discipline, et 6 combinaisons de deux modules pour une épreuve complète d’une heure /20 ;
 - 1 guide d'oral avec grille /20.
 
-Total : 13 ressources brevet originales (12 sujets/modules écrits, 1 guide oral). Les documents ne sont pas des annales officielles. Les jeux de données pédagogiques sont distincts des données mesurées. Les réponses ouvertes, les copies de brevet et la rédaction ne sont pas notées automatiquement. Les barèmes proposés sont indicatifs. L'oral nécessite un projet réel et un accompagnement adapté. Les contenus ne constituent pas une transcription exhaustive des programmes ni une validation institutionnelle ; une relecture disciplinaire par des enseignants est recommandée. L'application vise la série générale et les matières proposées ; elle ne couvre pas toutes les options ou les épreuves propres aux candidats individuels. La référence du programme reste l'année scolaire 2026–2027 : aucune actualisation automatique des programmes n'est effectuée.
+Total : 19 parcours, dont 13 ressources originales et 6 assemblages de modules scientifiques distincts. Les documents ne sont pas des annales officielles. Les jeux de données pédagogiques sont distincts des données mesurées. Les réponses ouvertes, les copies de brevet et la rédaction ne sont pas notées automatiquement. Les barèmes proposés sont indicatifs. L'oral nécessite un projet réel et un accompagnement adapté. Les contenus ne constituent pas une transcription exhaustive des programmes ni une validation institutionnelle ; une relecture disciplinaire par des enseignants est recommandée. L'application vise la série générale et les matières proposées ; elle ne couvre pas toutes les options ou les épreuves propres aux candidats individuels. La référence du programme reste l'année scolaire 2026–2027 : aucune actualisation automatique des programmes n'est effectuée.
 
 ## Sources publiques
 
@@ -64,6 +78,7 @@ Total : 13 ressources brevet originales (12 sujets/modules écrits, 1 guide oral
 - BO 2025, français/mathématiques cycle 3 : https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A
 - BO 2026, français/mathématiques cycle 4 : https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A
 - Ressources DNB : https://www.education.gouv.fr/bo/2026/Hebdo4/MENE2623228N et https://eduscol.education.gouv.fr/5607/les-epreuves-du-dnb
+- Fond de carte de l’annexe HG-A : Natural Earth 1:50m, domaine public, https://www.naturalearthdata.com/about/terms-of-use/ ; données vectorielles : https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson
 - Eurodistrict Strasbourg-Ortenau (exemple de mobilité transfrontalière, sujet B) : https://www.eurodistrict.eu/fr/node/55
 - Liens par discipline accessibles depuis les fiches et rubrique Programmes. En sixième, sciences et technologie relèvent d'un enseignement commun ; les catégories facilitent la recherche. Les langues comprennent anglais, espagnol et allemand, avec initiation dès la sixième.
 
@@ -77,6 +92,6 @@ Progression, historique, favoris, préférences, notes, brouillons, cartes mémo
 - content.js : corpus, catégories, questions et activités existants ; details.js : compléments indexés par ID ; approfondissements.js : cours détaillés, exercices corrigés et guide méthodologique du brevet ; dossiers.js : 47 compléments supplémentaires ; ateliers.js : 72 ateliers originaux couvrant les 72 couples classe/matière ; evaluations.js : extensions en deux parties, compétences et barèmes détaillés sur 20.
 - brevet.js : sujets et corrigés originaux ; app.js : interface et fonctions.
 - manifest.webmanifest, sw.js, deux icônes PNG : installation et cache versionné.
-- Les URL des scripts et styles et le nom du cache sont versionnés en 2.1.0.
+- Les URL des scripts et styles et le nom du cache sont versionnés en 2.2.0.
 - Voir VERIFICATION.md pour les vérifications et les limites des tests.
 - Projet indépendant non affilié à l'Éducation nationale. Conserver la licence MIT du dépôt.

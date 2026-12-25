@@ -1,5 +1,13 @@
 # Historique des versions de COLLÉGORA
 
+## 2.2.0 — brevet blanc en conditions d’examen — 25 décembre 2026
+
+- 44 PDF A4 natifs et paginés, dont des livrets distincts pour les deux parties de mathématiques et les phases du français ; corrigés, dictées et grille du jury séparés.
+- Six combinaisons de sciences sur 20 réunissant les modules existants ; 19 parcours au total.
+- Modalités de la session 2027, chronomètre par phase, aperçu candidat et masquage des corrections pendant le compte à rebours. Barèmes et quelques formulations ajustés.
+- Annexe cartographique Natural Earth (domaine public) pour le sujet HG-A ; documents authentiques et figures de l’édition illustrée conservés.
+- Maintenance PWA versionnée ; contenu hors brevet, stockage et données locales maintenus.
+
 ## 2.1.0 — édition illustrée et supports d’exercices — 25 décembre 2026
 
 - Mise en page des 325 séries de chapitre, 422 ressources d’activités, sujets blancs et fiches générées : titres, consignes, questions en blocs, espaces de rédaction, tableaux et figures utiles.

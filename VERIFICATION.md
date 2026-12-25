@@ -1,3 +1,14 @@
+# COLLÉGORA 2.2.0 — vérification du brevet blanc
+
+- Référentiel : BO spécial n° 4 du 17 septembre 2026, définition des épreuves du DNB à compter de 2027, https://www.education.gouv.fr/bo/2026/Hebdo4/MENE2623228N. Les sujets originaux ne sont ni officiels ni homologués.
+- 44 PDF, 96 pages A4 : contrôle de l’ouverture, des dimensions, des métadonnées, de la pagination, des planches-contact rendues et de l’inclusion binaire identique dans le script embarqué. Aucun document vide. Les sujets, corrigés, documents de surveillance et jury sont séparés. Cartographie réelle Natural Earth, domaine public.
+- 19 parcours : 13 ressources originales, plus 6 combinaisons réutilisant les modules de sciences A/B. Contrôle du chargement des 44 PDF, des phases, du téléchargement binaire, du masquage des réponses et des phases suivantes pendant le chronomètre, du blocage du changement de phase, de la fin de compte à rebours et de l’accès au corrigé après la phase.
+- Test Node avec DOM et stockage simulés : 2 286 vues (325 chapitres × 3, 422 activités × 3, 26 aperçus de phases et 19 corrections), sauvegarde d’une réponse, recherche, génération de 50 questions, affichage de photographies et figures. Tous les scripts passent la vérification syntaxique.
+- Six fichiers de contenu hors brevet et le fichier illustrations.js sont strictement identiques à la 2.1.0. Clé de stockage, identifiants historiques et sauvegardes conservés.
+- Limites : le navigateur graphique de test est indisponible ; le rendu PDF a été inspecté, mais le rendu web mobile, le téléchargement dans chaque navigateur et la PWA déployée doivent être vérifiés après publication. Le chronomètre n’est pas persistant après actualisation et n’est pas un système de surveillance. Une relecture par des enseignants reste recommandée.
+
+## Versions précédentes
+
 # COLLÉGORA 2.1.0 — vérification de l’édition illustrée
 
 - 18 images documentaires téléchargées depuis leurs pages de fichiers Wikimedia Commons, licences et crédits contrôlés ; planches-contact inspectées visuellement. Les JPEG sont réduits/compressés, sans génération d’image IA. Les 17 figures techniques ont été tracées d’après les données pédagogiques et inspectées. Les 25 tableaux reproduisent les données originales explicitement signalées.
